@@ -17,7 +17,7 @@ How Godot projects use lints. Nothing is installed. Each project's Makefile down
 
    $(GD_CHECK):
    	mkdir -p $(dir $@)
-   	curl -fsSL https://raw.githubusercontent.com/fanyuan1/lints/$(LINTS_REF)/scripts/gdscript_no_comments.py -o $@
+   	curl -fsSL https://raw.githubusercontent.com/jasonfanyuan/lints/$(LINTS_REF)/scripts/gdscript_no_comments.py -o $@
 
    check: $(GD_CHECK)
    	python3 $(GD_CHECK) .

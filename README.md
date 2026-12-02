@@ -54,7 +54,7 @@ Checks `.js .jsx .ts .tsx .mjs .cjs .mts .cts`. Skips `node_modules`, `dist`, `b
 ## Install
 
 ```bash
-npm i -D github:fanyuan1/lints eslint
+npm i -D github:jasonfanyuan/lints eslint
 ```
 
 ```js
